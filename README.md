@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://nathanramorim.github.io"><img src="https://img.shields.io/badge/site-nathanramorim.github.io-4f8ef7?style=for-the-badge&labelColor=0d0f14" alt="Site"/></a>
+  <a href="https://nathanramorim.com"><img src="https://img.shields.io/badge/site-nathanramorim.com-4f8ef7?style=for-the-badge&labelColor=0d0f14" alt="Site"/></a>
   <a href="https://www.linkedin.com/in/nathanramorim"><img src="https://img.shields.io/badge/LinkedIn-conectar-4f8ef7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0f14" alt="LinkedIn"/></a>
-  <a href="https://forge-sdd.vercel.app"><img src="https://img.shields.io/badge/Forge_SDD-docs-4f8ef7?style=for-the-badge&labelColor=0d0f14" alt="Forge SDD"/></a>
+  <a href="https://forge-sdd.org"><img src="https://img.shields.io/badge/Forge_SDD-docs-4f8ef7?style=for-the-badge&labelColor=0d0f14" alt="Forge SDD"/></a>
   <a href="https://www.npmjs.com/package/@nathanramorim/forge-sdd"><img src="https://img.shields.io/npm/v/@nathanramorim/forge-sdd?style=for-the-badge&label=npm&color=4f8ef7&labelColor=0d0f14" alt="npm"/></a>
 </p>
 
@@ -13,17 +13,17 @@
 
 ---
 
-### Transformo problema de negócio em sistema funcionando, usando IA no jeito de entregar.
+### Resolvo problema de negócio com método e conhecimento, usando IA no jeito de entregar.
 
-Arquiteto de soluções e tech lead na **DTI Digital**, com mais de 5 anos liderando times em empresas com regras fortes de segurança e governança. Na **Busize**, minha consultoria, levo operação, automação e IA aplicada para empresas menores.
+Arquiteto de soluções e tech lead na **DTI Digital**, com mais de 5 anos liderando times em empresas com regras fortes de segurança e governança. Na **Busize**, treino e acompanho pessoas e times para usarem IA no trabalho do dia a dia, com autonomia.
 
 Meu foco não é a linguagem. É **entregar resultado sem surpresa**: primeiro escrevo o que vai ser feito, os agentes de IA fazem o trabalho repetitivo, e as pessoas decidem o que importa.
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>🧭</h3><b>Arquitetura</b><br/><sub>soluções em nuvem que cabem no orçamento e na governança</sub></td>
-<td align="center" width="25%"><h3>🤖</h3><b>Operação com IA</b><br/><sub>agentes que vão da tarefa ao deploy</sub></td>
-<td align="center" width="25%"><h3>⚙️</h3><b>Automação</b><br/><sub>trabalho manual que passa a rodar sozinho</sub></td>
+<td align="center" width="25%"><h3>🧭</h3><b>Arquitetura</b><br/><sub>como decidir uma arquitetura que cabe no orçamento e na governança</sub></td>
+<td align="center" width="25%"><h3>🤖</h3><b>Operação com IA</b><br/><sub>treinamento para usar agentes no dia a dia</sub></td>
+<td align="center" width="25%"><h3>⚙️</h3><b>Automação</b><br/><sub>como identificar o trabalho manual que vale automatizar</sub></td>
 <td align="center" width="25%"><h3>👥</h3><b>Liderança técnica</b><br/><sub>times que entregam com método, não com heroísmo</sub></td>
 </tr>
 </table>
@@ -36,7 +36,9 @@ Meu foco não é a linguagem. É **entregar resultado sem surpresa**: primeiro e
 
 ---
 
-## 🛠️ Ferramentas que construí
+## 🧩 Skills e ferramentas abertas
+
+Skills de IA para Claude Code e o método que organiza o trabalho com IA. Todas com banner, uso e exemplos em [nathanramorim.com/projetos](https://nathanramorim.com/projetos).
 
 | | Ferramenta | Problema que resolve | Como resolve |
 |:-:|---|---|---|
@@ -104,13 +106,13 @@ Publico a série **AI Engineering** no [LinkedIn](https://www.linkedin.com/in/na
 <summary><b>🇺🇸 English</b></summary>
 <br/>
 
-### I turn business problems into running systems, with AI built into how delivery happens.
+### I solve business problems with method and knowledge, with AI built into how delivery happens.
 
-Solutions Architect and Tech Lead at **DTI Digital**, with 5+ years leading teams in enterprise environments with strong governance. Through **Busize**, my consultancy, I bring operations, automation and applied AI to smaller businesses.
+Solutions Architect and Tech Lead at **DTI Digital**, with 5+ years leading teams in enterprise environments with strong governance. Through **Busize**, I train and mentor people and teams to use AI in their daily work, on their own.
 
 My focus isn't the language. It's **delivering without surprises**: write down what will be built first, let AI agents do the repetitive work, and keep people making the calls that matter.
 
-**What I've built**
+**Open skills and tools**
 
 | Tool | What it does |
 |---|---|
